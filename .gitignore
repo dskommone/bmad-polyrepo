@@ -1,6 +1,3 @@
-# Eigene Git-Repos, getrennt versioniert
-/frontend/
-/backend/
 
 # Persönliche Claude-Code-Einstellungen
 .claude/settings.local.json
