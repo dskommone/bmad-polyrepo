@@ -1,0 +1,14 @@
+# Eigene Git-Repos, getrennt versioniert
+/frontend/
+/backend/
+
+# Persönliche Claude-Code-Einstellungen
+.claude/settings.local.json
+
+# Betriebssystem und Editoren
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
