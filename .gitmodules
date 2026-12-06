@@ -1,8 +1,8 @@
 [submodule "frontend"]
-	path = frontend
+	path = qlik
 	url = https://github.com/dskommone/bmad-polyrepo-qlik.git
 	branch = main
 [submodule "backend"]
-	path = backend
+	path = statistik
 	url = https://github.com/dskommone/bmad-polyrepo-statistik.git
 	branch = main
